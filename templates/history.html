@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head><title>Customer History</title></head>
+<body>
+
+<h2>Customer History</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Room No</th>
+        <th>Check-In</th>
+        <th>Check-Out</th>
+    </tr>
+
+    {% for c in data %}
+    <tr>
+        <td>{{ c[1] }}</td>
+        <td>{{ c[2] }}</td>
+        <td>{{ c[3] }}</td>
+        <td>{{ c[4] }}</td>
+        <td>{{ c[5] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Hotel Management System</h1>
+
+<a href="/add-room" class="btn">Add Room</a>
+<a href="/history" class="btn">Customer History</a>
+
+<table>
+    <tr>
+        <th>Room No</th>
+        <th>Floor</th>
+        <th>Beds</th>
+        <th>Price</th>
+        <th>Status</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for r in rooms %}
+    <tr class="{{ r[5] }}">
+        <td>{{ r[1] }}</td>
+        <td>{{ r[2] }}</td>
+        <td>{{ r[3] }}</td>
+        <td>{{ r[4] }}</td>
+        <td>{{ r[5] }}</td>
+        <td>
+            <a href="/update/{{ r[0] }}">Update</a> |
+            <a href="/delete/{{ r[0] }}">Delete</a> |
+            <a href="/checkin/{{ r[1] }}">Check-In</a> |
+            <a href="/checkout/{{ r[1] }}">Check-Out</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

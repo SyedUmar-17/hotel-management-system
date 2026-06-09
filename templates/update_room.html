@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Update Room</title></head>
+<body>
+
+<h2>Update Room</h2>
+
+<form method="POST">
+    Room No: <input type="number" name="room_no" value="{{ room[1] }}" required><br>
+    Floor: <input type="number" name="floor" value="{{ room[2] }}" required><br>
+    Beds: <input type="number" name="beds" value="{{ room[3] }}" required><br>
+    Price: <input type="number" name="price" value="{{ room[4] }}" required><br>
+    <button>Update</button>
+</form>
+
+</body>
+</html>
