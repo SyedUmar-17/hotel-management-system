@@ -135,4 +135,4 @@ def history():
     data = cur.fetchall()
     return render_template("history.html", data=data)
 
-app.run(host="0.0.0.0", debug=True)
+app.run(debug=True)
